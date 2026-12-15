@@ -4,6 +4,7 @@
   "facts": {
     "theme|version": "7",
     "theme|defaultTransition": "instant",
+    "theme|menuLayout": "list",
     "theme|views": "system\nscreen\nbasic\nmenu"
   }
 }
